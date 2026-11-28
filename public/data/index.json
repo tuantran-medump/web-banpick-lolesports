@@ -4,10 +4,10 @@
   {
    "patch": "26.23",
    "internal": "16.23",
-   "games": 43,
+   "games": 48,
    "tier1Games": 0,
    "firstDate": "2026-11-19 15:11:00",
-   "lastDate": "2026-11-27 20:36:00"
+   "lastDate": "2026-11-28 15:44:00"
   },
   {
    "patch": "26.22",
@@ -1619,14 +1619,14 @@
    "year": 2026,
    "tier": "2",
    "file": "2026/GG_Arena_by_Teknosa.json",
-   "games": 4,
-   "series": 1,
-   "leaguepediaGames": 4,
+   "games": 9,
+   "series": 2,
+   "leaguepediaGames": 9,
    "firstDate": "2026-11-19 15:11:00",
-   "lastDate": "2026-11-19 18:07:00",
-   "maxGameInSeries": 4,
+   "lastDate": "2026-11-28 15:44:00",
+   "maxGameInSeries": 5,
    "patches": {
-    "26.23": 4
+    "26.23": 9
    }
   },
   {
