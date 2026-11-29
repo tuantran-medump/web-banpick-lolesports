@@ -1,13 +1,8 @@
 {
  "source": "Oracle's Elixir (oracleselixir.com)",
- "updated": "2026-11-24",
+ "updated": "2026-11-29",
  "files": {
   "2025_LoL_esports_match_data_from_OraclesElixir.csv": 79186324,
-  "2026_LoL_esports_match_data_from_OraclesElixir.csv": 79839873
- },
- "leaguepedia": {
-  "fetched": "2026-11-29",
-  "since": "2026-11-18 00:00:00",
-  "games": 58
+  "2026_LoL_esports_match_data_from_OraclesElixir.csv": 79864486
  }
 }
