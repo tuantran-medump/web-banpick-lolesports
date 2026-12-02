@@ -4,10 +4,10 @@
   {
    "patch": "26.23",
    "internal": "16.23",
-   "games": 65,
+   "games": 77,
    "tier1Games": 0,
    "firstDate": "2026-11-21 16:10:20",
-   "lastDate": "2026-12-01 20:04:00"
+   "lastDate": "2026-12-01 20:11:00"
   },
   {
    "patch": "26.22",
@@ -1589,14 +1589,14 @@
    "year": 2026,
    "tier": "2",
    "file": "2026/ElmiilloR_Invitational_Cup.json",
-   "games": 8,
-   "series": 4,
-   "leaguepediaGames": 8,
+   "games": 14,
+   "series": 7,
+   "leaguepediaGames": 14,
    "firstDate": "2026-11-30 15:27:00",
-   "lastDate": "2026-11-30 22:15:00",
+   "lastDate": "2026-12-01 20:11:00",
    "maxGameInSeries": 2,
    "patches": {
-    "26.23": 8
+    "26.23": 14
    }
   },
   {
@@ -2347,14 +2347,14 @@
    "year": 2026,
    "tier": "2",
    "file": "2026/Streamers_Clash.json",
-   "games": 18,
-   "series": 18,
-   "leaguepediaGames": 18,
+   "games": 24,
+   "series": 24,
+   "leaguepediaGames": 24,
    "firstDate": "2026-11-27 16:09:00",
-   "lastDate": "2026-11-30 20:13:00",
+   "lastDate": "2026-12-01 20:07:00",
    "maxGameInSeries": 1,
    "patches": {
-    "26.23": 18
+    "26.23": 24
    }
   },
   {
