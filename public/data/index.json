@@ -4,10 +4,10 @@
   {
    "patch": "26.23",
    "internal": "16.23",
-   "games": 90,
+   "games": 96,
    "tier1Games": 0,
    "firstDate": "2026-11-21 16:10:20",
-   "lastDate": "2026-12-02 21:31:00"
+   "lastDate": "2026-12-03 22:41:00"
   },
   {
    "patch": "26.22",
@@ -1589,14 +1589,14 @@
    "year": 2026,
    "tier": "2",
    "file": "2026/ElmiilloR_Invitational_Cup.json",
-   "games": 21,
-   "series": 11,
-   "leaguepediaGames": 21,
+   "games": 27,
+   "series": 14,
+   "leaguepediaGames": 27,
    "firstDate": "2026-11-30 15:27:00",
-   "lastDate": "2026-12-02 21:31:00",
+   "lastDate": "2026-12-03 22:41:00",
    "maxGameInSeries": 2,
    "patches": {
-    "26.23": 21
+    "26.23": 27
    }
   },
   {
