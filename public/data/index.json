@@ -4,10 +4,10 @@
   {
    "patch": "26.23",
    "internal": "16.23",
-   "games": 96,
+   "games": 99,
    "tier1Games": 0,
    "firstDate": "2026-11-21 16:10:20",
-   "lastDate": "2026-12-03 22:41:00"
+   "lastDate": "2026-12-04 18:59:00"
   },
   {
    "patch": "26.22",
@@ -2608,14 +2608,14 @@
    "year": 2027,
    "tier": "2",
    "file": "2027/Prime_League_1st_Division.json",
-   "games": 20,
-   "series": 6,
-   "leaguepediaGames": 20,
+   "games": 23,
+   "series": 7,
+   "leaguepediaGames": 23,
    "firstDate": "2026-11-27 17:08:00",
-   "lastDate": "2026-12-01 20:04:00",
+   "lastDate": "2026-12-04 18:59:00",
    "maxGameInSeries": 4,
    "patches": {
-    "26.23": 20
+    "26.23": 23
    }
   },
   {
