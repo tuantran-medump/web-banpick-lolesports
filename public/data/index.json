@@ -4,10 +4,10 @@
   {
    "patch": "26.23",
    "internal": "16.23",
-   "games": 119,
+   "games": 130,
    "tier1Games": 0,
    "firstDate": "2026-11-21 16:10:20",
-   "lastDate": "2026-12-05 19:18:00"
+   "lastDate": "2026-12-06 18:32:00"
   },
   {
    "patch": "26.22",
@@ -2161,14 +2161,14 @@
    "year": 2026,
    "tier": "2",
    "file": "2026/League_of_Legends_Caster_Host_Championship.json",
-   "games": 4,
-   "series": 2,
-   "leaguepediaGames": 4,
+   "games": 8,
+   "series": 4,
+   "leaguepediaGames": 8,
    "firstDate": "2026-12-05 07:11:00",
-   "lastDate": "2026-12-05 10:10:00",
+   "lastDate": "2026-12-06 10:01:00",
    "maxGameInSeries": 2,
    "patches": {
-    "26.23": 4
+    "26.23": 8
    }
   },
   {
@@ -2257,6 +2257,21 @@
     "26.15": 30,
     "26.16": 20,
     "26.17": 23
+   }
+  },
+  {
+   "league": "Nova Series",
+   "year": 2026,
+   "tier": "2",
+   "file": "2026/Nova_Series.json",
+   "games": 3,
+   "series": 1,
+   "leaguepediaGames": 3,
+   "firstDate": "2026-12-06 16:05:00",
+   "lastDate": "2026-12-06 17:55:00",
+   "maxGameInSeries": 3,
+   "patches": {
+    "26.23": 3
    }
   },
   {
@@ -2623,14 +2638,14 @@
    "year": 2027,
    "tier": "2",
    "file": "2027/Prime_League_1st_Division.json",
-   "games": 27,
-   "series": 8,
-   "leaguepediaGames": 27,
+   "games": 31,
+   "series": 9,
+   "leaguepediaGames": 31,
    "firstDate": "2026-11-27 17:08:00",
-   "lastDate": "2026-12-05 19:18:00",
+   "lastDate": "2026-12-06 18:32:00",
    "maxGameInSeries": 4,
    "patches": {
-    "26.23": 27
+    "26.23": 31
    }
   },
   {
