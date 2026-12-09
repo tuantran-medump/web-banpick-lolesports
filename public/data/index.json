@@ -4,10 +4,10 @@
   {
    "patch": "26.23",
    "internal": "16.23",
-   "games": 175,
+   "games": 195,
    "tier1Games": 0,
    "firstDate": "2026-11-21 16:10:20",
-   "lastDate": "2026-12-08 12:53:00"
+   "lastDate": "2026-12-09 12:25:00"
   },
   {
    "patch": "26.22",
@@ -1589,14 +1589,14 @@
    "year": 2026,
    "tier": "2",
    "file": "2026/ElmiilloR_Invitational_Cup.json",
-   "games": 45,
-   "series": 24,
-   "leaguepediaGames": 45,
+   "games": 51,
+   "series": 27,
+   "leaguepediaGames": 51,
    "firstDate": "2026-11-30 15:27:00",
-   "lastDate": "2026-12-07 23:47:00",
+   "lastDate": "2026-12-08 23:27:00",
    "maxGameInSeries": 2,
    "patches": {
-    "26.23": 45
+    "26.23": 51
    }
   },
   {
@@ -2161,14 +2161,14 @@
    "year": 2026,
    "tier": "2",
    "file": "2026/League_of_Legends_Caster_Host_Championship.json",
-   "games": 18,
-   "series": 8,
-   "leaguepediaGames": 18,
+   "games": 23,
+   "series": 10,
+   "leaguepediaGames": 23,
    "firstDate": "2026-12-05 07:11:00",
-   "lastDate": "2026-12-08 12:53:00",
+   "lastDate": "2026-12-09 12:25:00",
    "maxGameInSeries": 3,
    "patches": {
-    "26.23": 18
+    "26.23": 23
    }
   },
   {
@@ -2377,14 +2377,14 @@
    "year": 2026,
    "tier": "2",
    "file": "2026/Streamers_Clash.json",
-   "games": 50,
-   "series": 37,
-   "leaguepediaGames": 50,
+   "games": 54,
+   "series": 39,
+   "leaguepediaGames": 54,
    "firstDate": "2026-11-27 16:09:00",
-   "lastDate": "2026-12-07 20:52:00",
+   "lastDate": "2026-12-08 20:17:00",
    "maxGameInSeries": 3,
    "patches": {
-    "26.23": 50
+    "26.23": 54
    }
   },
   {
@@ -2638,14 +2638,14 @@
    "year": 2027,
    "tier": "2",
    "file": "2027/Prime_League_1st_Division.json",
-   "games": 31,
-   "series": 9,
-   "leaguepediaGames": 31,
+   "games": 36,
+   "series": 10,
+   "leaguepediaGames": 36,
    "firstDate": "2026-11-27 17:08:00",
-   "lastDate": "2026-12-06 18:32:00",
-   "maxGameInSeries": 4,
+   "lastDate": "2026-12-08 20:40:00",
+   "maxGameInSeries": 5,
    "patches": {
-    "26.23": 31
+    "26.23": 36
    }
   },
   {
