@@ -4,10 +4,10 @@
   {
    "patch": "26.23",
    "internal": "16.23",
-   "games": 195,
+   "games": 211,
    "tier1Games": 0,
    "firstDate": "2026-11-21 16:10:20",
-   "lastDate": "2026-12-09 12:25:00"
+   "lastDate": "2026-12-09 19:13:00"
   },
   {
    "patch": "26.22",
@@ -1589,14 +1589,14 @@
    "year": 2026,
    "tier": "2",
    "file": "2026/ElmiilloR_Invitational_Cup.json",
-   "games": 51,
-   "series": 27,
-   "leaguepediaGames": 51,
+   "games": 54,
+   "series": 28,
+   "leaguepediaGames": 54,
    "firstDate": "2026-11-30 15:27:00",
-   "lastDate": "2026-12-08 23:27:00",
+   "lastDate": "2026-12-09 19:13:00",
    "maxGameInSeries": 2,
    "patches": {
-    "26.23": 51
+    "26.23": 54
    }
   },
   {
@@ -2412,6 +2412,21 @@
     "26.15": 19,
     "26.16": 22,
     "26.17": 15
+   }
+  },
+  {
+   "league": "TESFED Türkiye Cup 2023",
+   "year": 2026,
+   "tier": "2",
+   "file": "2026/TESFED_T_rkiye_Cup_2023.json",
+   "games": 13,
+   "series": 6,
+   "leaguepediaGames": 13,
+   "firstDate": "2026-12-09 15:11:00",
+   "lastDate": "2026-12-09 18:46:00",
+   "maxGameInSeries": 3,
+   "patches": {
+    "26.23": 13
    }
   },
   {
