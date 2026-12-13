@@ -2,12 +2,20 @@
  "source": "Oracle's Elixir (oracleselixir.com)",
  "patches": [
   {
+   "patch": "26.24",
+   "internal": "16.24",
+   "games": 5,
+   "tier1Games": 0,
+   "firstDate": "2026-12-12 15:07:00",
+   "lastDate": "2026-12-12 19:31:00"
+  },
+  {
    "patch": "26.23",
    "internal": "16.23",
-   "games": 230,
+   "games": 234,
    "tier1Games": 0,
    "firstDate": "2026-11-21 16:10:20",
-   "lastDate": "2026-12-12 12:34:00"
+   "lastDate": "2026-12-12 17:32:00"
   },
   {
    "patch": "26.22",
@@ -2320,6 +2328,21 @@
    }
   },
   {
+   "league": "RIVALS LEAGUE",
+   "year": 2026,
+   "tier": "2",
+   "file": "2026/RIVALS_LEAGUE.json",
+   "games": 5,
+   "series": 1,
+   "leaguepediaGames": 5,
+   "firstDate": "2026-12-12 15:07:00",
+   "lastDate": "2026-12-12 19:31:00",
+   "maxGameInSeries": 5,
+   "patches": {
+    "26.24": 5
+   }
+  },
+  {
    "league": "RL",
    "year": 2026,
    "tier": "2",
@@ -2377,14 +2400,14 @@
    "year": 2026,
    "tier": "2",
    "file": "2026/Streamers_Clash.json",
-   "games": 56,
-   "series": 40,
-   "leaguepediaGames": 56,
+   "games": 60,
+   "series": 41,
+   "leaguepediaGames": 60,
    "firstDate": "2026-11-27 16:09:00",
-   "lastDate": "2026-12-12 12:34:00",
-   "maxGameInSeries": 3,
+   "lastDate": "2026-12-12 17:32:00",
+   "maxGameInSeries": 4,
    "patches": {
-    "26.23": 56
+    "26.23": 60
    }
   },
   {
