@@ -12,10 +12,10 @@
   {
    "patch": "26.23",
    "internal": "16.23",
-   "games": 244,
+   "games": 260,
    "tier1Games": 0,
    "firstDate": "2026-11-21 16:10:20",
-   "lastDate": "2026-12-12 23:06:00"
+   "lastDate": "2026-12-14 10:57:00"
   },
   {
    "patch": "26.22",
@@ -1597,14 +1597,14 @@
    "year": 2026,
    "tier": "2",
    "file": "2026/ElmiilloR_Invitational_Cup.json",
-   "games": 73,
-   "series": 34,
-   "leaguepediaGames": 73,
+   "games": 80,
+   "series": 36,
+   "leaguepediaGames": 80,
    "firstDate": "2026-11-30 15:27:00",
-   "lastDate": "2026-12-12 23:06:00",
+   "lastDate": "2026-12-13 22:51:00",
    "maxGameInSeries": 5,
    "patches": {
-    "26.23": 73
+    "26.23": 80
    }
   },
   {
@@ -2169,14 +2169,14 @@
    "year": 2026,
    "tier": "2",
    "file": "2026/League_of_Legends_Caster_Host_Championship.json",
-   "games": 23,
-   "series": 10,
-   "leaguepediaGames": 23,
+   "games": 27,
+   "series": 11,
+   "leaguepediaGames": 27,
    "firstDate": "2026-12-05 07:11:00",
-   "lastDate": "2026-12-09 12:25:00",
-   "maxGameInSeries": 3,
+   "lastDate": "2026-12-14 10:57:00",
+   "maxGameInSeries": 4,
    "patches": {
-    "26.23": 23
+    "26.23": 27
    }
   },
   {
@@ -2676,14 +2676,14 @@
    "year": 2027,
    "tier": "2",
    "file": "2027/Prime_League_1st_Division.json",
-   "games": 40,
-   "series": 11,
-   "leaguepediaGames": 40,
+   "games": 45,
+   "series": 12,
+   "leaguepediaGames": 45,
    "firstDate": "2026-11-27 17:08:00",
-   "lastDate": "2026-12-11 19:54:00",
+   "lastDate": "2026-12-13 20:13:00",
    "maxGameInSeries": 5,
    "patches": {
-    "26.23": 40
+    "26.23": 45
    }
   },
   {
