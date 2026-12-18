@@ -4,18 +4,18 @@
   {
    "patch": "26.24",
    "internal": "16.24",
-   "games": 9,
+   "games": 11,
    "tier1Games": 0,
    "firstDate": "2026-12-12 15:07:00",
-   "lastDate": "2026-12-13 18:32:00"
+   "lastDate": "2026-12-18 17:07:00"
   },
   {
    "patch": "26.23",
    "internal": "16.23",
-   "games": 265,
+   "games": 268,
    "tier1Games": 0,
    "firstDate": "2026-11-21 16:10:20",
-   "lastDate": "2026-12-15 11:36:00"
+   "lastDate": "2026-12-18 17:07:00"
   },
   {
    "patch": "26.22",
@@ -1597,14 +1597,29 @@
    "year": 2026,
    "tier": "2",
    "file": "2026/ElmiilloR_Invitational_Cup.json",
-   "games": 80,
-   "series": 36,
-   "leaguepediaGames": 80,
+   "games": 83,
+   "series": 37,
+   "leaguepediaGames": 83,
    "firstDate": "2026-11-30 15:27:00",
-   "lastDate": "2026-12-13 22:51:00",
+   "lastDate": "2026-12-18 17:07:00",
    "maxGameInSeries": 5,
    "patches": {
-    "26.23": 80
+    "26.23": 83
+   }
+  },
+  {
+   "league": "Esports Series Madrid",
+   "year": 2026,
+   "tier": "2",
+   "file": "2026/Esports_Series_Madrid.json",
+   "games": 2,
+   "series": 1,
+   "leaguepediaGames": 2,
+   "firstDate": "2026-12-18 16:21:00",
+   "lastDate": "2026-12-18 17:07:00",
+   "maxGameInSeries": 2,
+   "patches": {
+    "26.24": 2
    }
   },
   {
