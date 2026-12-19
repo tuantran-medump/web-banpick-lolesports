@@ -12,10 +12,10 @@
   {
    "patch": "26.23",
    "internal": "16.23",
-   "games": 268,
+   "games": 271,
    "tier1Games": 0,
    "firstDate": "2026-11-21 16:10:20",
-   "lastDate": "2026-12-18 17:07:00"
+   "lastDate": "2026-12-19 09:52:00"
   },
   {
    "patch": "26.22",
@@ -2184,14 +2184,14 @@
    "year": 2026,
    "tier": "2",
    "file": "2026/League_of_Legends_Caster_Host_Championship.json",
-   "games": 32,
-   "series": 12,
-   "leaguepediaGames": 32,
+   "games": 35,
+   "series": 13,
+   "leaguepediaGames": 35,
    "firstDate": "2026-12-05 07:11:00",
-   "lastDate": "2026-12-15 11:36:00",
+   "lastDate": "2026-12-19 09:52:00",
    "maxGameInSeries": 5,
    "patches": {
-    "26.23": 32
+    "26.23": 35
    }
   },
   {
