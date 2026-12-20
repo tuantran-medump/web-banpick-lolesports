@@ -4,10 +4,10 @@
   {
    "patch": "26.24",
    "internal": "16.24",
-   "games": 14,
+   "games": 18,
    "tier1Games": 0,
    "firstDate": "2026-12-12 15:07:00",
-   "lastDate": "2026-12-19 18:32:00"
+   "lastDate": "2026-12-20 14:34:00"
   },
   {
    "patch": "26.23",
@@ -1678,11 +1678,11 @@
    "year": 2026,
    "tier": "2",
    "file": "2026/HLL.json",
-   "games": 279,
-   "series": 116,
-   "leaguepediaGames": 12,
+   "games": 283,
+   "series": 117,
+   "leaguepediaGames": 16,
    "firstDate": "2025-07-29 15:10:01",
-   "lastDate": "2026-12-19 18:32:00",
+   "lastDate": "2026-12-20 14:34:00",
    "maxGameInSeries": 5,
    "patches": {
     "25.13": 8,
@@ -1701,7 +1701,7 @@
     "26.17": 23,
     "26.22": 14,
     "26.23": 19,
-    "26.24": 3
+    "26.24": 7
    }
   },
   {
