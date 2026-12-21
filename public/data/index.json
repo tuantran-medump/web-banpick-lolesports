@@ -4,7 +4,7 @@
   {
    "patch": "26.24",
    "internal": "16.24",
-   "games": 18,
+   "games": 21,
    "tier1Games": 0,
    "firstDate": "2026-12-12 15:07:00",
    "lastDate": "2026-12-20 14:34:00"
@@ -458,15 +458,16 @@
    "year": 2025,
    "tier": "2",
    "file": "2025/CT.json",
-   "games": 50,
-   "series": 22,
-   "leaguepediaGames": 0,
+   "games": 53,
+   "series": 23,
+   "leaguepediaGames": 3,
    "firstDate": "2025-06-14 15:17:55",
-   "lastDate": "2025-07-16 17:53:54",
+   "lastDate": "2026-12-20 13:07:00",
    "maxGameInSeries": 5,
    "patches": {
     "25.11": 46,
-    "25.13": 4
+    "25.13": 4,
+    "26.24": 3
    }
   },
   {
